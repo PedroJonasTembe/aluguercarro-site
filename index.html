@@ -27,8 +27,9 @@ html{scroll-behavior:smooth}
 .chip{font-family:inherit;cursor:pointer;min-height:44px;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;background:#fff;color:#34425E;border:1.5px solid #DCE3F0;transition:all .2s}
 .chip:hover{border-color:#1652C4}
 .chip.on{background:#0B1B3A;color:#fff;border-color:#0B1B3A}
-@media (max-width:720px){header nav{display:none!important}header>div{flex-wrap:nowrap!important;padding:10px 16px!important}header .btn{padding:10px 14px!important;font-size:13px!important;white-space:nowrap}header a>span:nth-child(2)>span:last-child{display:none}.hero-bg{background-image:linear-gradient(180deg,rgba(7,22,52,.78),rgba(7,22,52,.92)),url(img/palisade.jpg)!important}#topo>div{padding:72px 20px 120px!important}}
+@media (max-width:720px){header>div:first-child{flex-wrap:nowrap!important;padding:10px 16px!important}header .btn{padding:10px 14px!important;font-size:13px!important;white-space:nowrap}header a>span:nth-child(2)>span:last-child{display:none}.hero-bg{background-image:linear-gradient(180deg,rgba(7,22,52,.78),rgba(7,22,52,.92)),url(img/palisade.jpg)!important}#topo>div{padding:72px 20px 120px!important}}
 </style>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 <div style="font-family:'Poppins',system-ui,sans-serif;color:#0B1B3A;background:#F3F5FA;min-height:100vh">
@@ -45,17 +46,29 @@ html{scroll-behavior:smooth}
 <span style="font-size:9px;letter-spacing:.28em;color:#5B6B88;font-weight:500">ALUGUER DE VIATURAS</span>
 </span>
 </a>
-<nav style="display:flex;gap:28px;flex-wrap:wrap;font-size:14px;font-weight:500">
+<nav class="desk-nav" aria-label="Principal" style="display:flex;gap:28px;flex-wrap:wrap;font-size:14px;font-weight:500">
 <a href="#servicos" style="color:#34425E">Serviços</a>
 <a href="#frota" style="color:#34425E">Frota</a>
 <a href="#planos" style="color:#34425E">Planos</a>
 <a href="#sobre" style="color:#34425E">Quem somos</a>
 <a href="#contacto" style="color:#34425E">Contacto</a>
 </nav>
-<a class="btn" href="https://wa.me/258840000000" style="display:flex;align-items:center;gap:8px;background:#1652C4;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:600;min-height:44px">
+<a class="btn desk-cta" href="https://wa.me/258840000000" style="display:flex;align-items:center;gap:8px;background:#1652C4;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:600;min-height:44px">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
 Peça orçamento
 </a>
+<button type="button" class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+</div>
+<div id="mmenu" class="mmenu" hidden>
+<nav aria-label="Menu móvel">
+<a href="#servicos">Serviços<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a href="#frota">Frota<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a href="#planos">Planos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a href="#sobre">Quem somos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a href="#contacto">Contacto<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+</nav>
+<a class="mm-cta" href="https://wa.me/258840000000"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Peça orçamento no WhatsApp</a>
+<a class="mm-call" href="tel:+258840000000" data-tel="phone1">Ligar <span data-s="phone1">+258 84 000 0000</span></a>
 </div>
 </header>
 
@@ -70,7 +83,7 @@ Peça orçamento
 <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:8px">
 <a class="btn" href="#frota" style="background:#fff;color:#0B1B3A;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;min-height:52px;display:flex;align-items:center;gap:10px">Ver a frota
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="btn" href="https://wa.me/258840000000" style="border:1.5px solid rgba(255,255,255,.55);color:#fff;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;min-height:52px;display:flex;align-items:center;gap:10px">WhatsApp 84 000 0000</a>
+<a class="btn" href="https://wa.me/258840000000" style="border:1.5px solid rgba(255,255,255,.55);color:#fff;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;min-height:52px;display:flex;align-items:center;gap:10px">WhatsApp <span data-s="phone1short">84 000 0000</span></a>
 </div>
 </div>
 </section>
@@ -78,7 +91,7 @@ Peça orçamento
 <!-- QUICK FACTS -->
 <section style="max-width:1240px;margin:-64px auto 0;padding:0 24px;position:relative;z-index:2">
 <div style="background:#fff;border-radius:24px;box-shadow:0 30px 60px -30px rgba(14,40,100,.35);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));overflow:hidden">
-<div style="padding:28px 30px;border-right:1px solid #EDF0F6"><div style="font-size:40px;font-weight:800;color:#1652C4;line-height:1">15</div><div style="font-size:14px;font-weight:600;margin-top:8px">Viaturas na frota</div><div style="font-size:13px;color:#5B6B88">Ligeiros · SUV · Pick-ups · Carga</div></div>
+<div style="padding:28px 30px;border-right:1px solid #EDF0F6"><div style="font-size:40px;font-weight:800;color:#1652C4;line-height:1" data-count="total">15</div><div style="font-size:14px;font-weight:600;margin-top:8px">Viaturas na frota</div><div style="font-size:13px;color:#5B6B88">Ligeiros · SUV · Pick-ups · Carga</div></div>
 <div style="padding:28px 30px;border-right:1px solid #EDF0F6"><div style="font-size:22px;font-weight:700;color:#1652C4">Diário</div><div style="font-size:14px;font-weight:600;margin-top:8px">Planos flexíveis</div><div style="font-size:13px;color:#5B6B88">Semanal · Mensal · Anual</div></div>
 <div style="padding:28px 30px;border-right:1px solid #EDF0F6"><div style="font-size:22px;font-weight:700;color:#1652C4">Motorista</div><div style="font-size:14px;font-weight:600;margin-top:8px">Opcional</div><div style="font-size:13px;color:#5B6B88">Conduza você ou nós conduzimos</div></div>
 <div style="padding:28px 30px"><div style="font-size:22px;font-weight:700;color:#1652C4">Entrega</div><div style="font-size:14px;font-weight:600;margin-top:8px">E recolha da viatura</div><div style="font-size:13px;color:#5B6B88">Onde e quando precisar</div></div>
@@ -189,19 +202,22 @@ Peça orçamento
 <section id="frota" style="max-width:1240px;margin:0 auto;padding:100px 24px 40px">
 <div style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:36px">
 <div style="font-size:12px;letter-spacing:.3em;color:#1652C4;font-weight:600">A NOSSA FROTA 2026</div>
-<h2 style="margin:0;font-size:clamp(32px,4vw,48px);font-weight:700;letter-spacing:-.02em;line-height:1.1">15 viaturas. <span style="font-weight:300">Uma para cada missão.</span></h2>
+<h2 style="margin:0;font-size:clamp(32px,4vw,48px);font-weight:700;letter-spacing:-.02em;line-height:1.1"><span data-count="total">15</span> viaturas. <span style="font-weight:300">Uma para cada missão.</span></h2>
 <p style="margin:0;max-width:560px;font-size:16px;line-height:1.7;color:#4A5875">Da limousine para o seu casamento ao camião pesado para a sua logística — escolha a categoria.</p>
 </div>
 <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:40px">
+<div id="fleet-cats" style="display:contents">
 <button type="button" class="chip on" data-cat="all" aria-pressed="true">Todas <span style="opacity:.6;font-weight:500">15</span></button>
 <button type="button" class="chip" data-cat="eventos" aria-pressed="false">Eventos <span style="opacity:.6;font-weight:500">1</span></button>
 <button type="button" class="chip" data-cat="ligeiros" aria-pressed="false">Ligeiros &amp; SUV <span style="opacity:.6;font-weight:500">4</span></button>
 <button type="button" class="chip" data-cat="pickups" aria-pressed="false">Pick-ups 4x4 <span style="opacity:.6;font-weight:500">5</span></button>
 <button type="button" class="chip" data-cat="passageiros" aria-pressed="false">Passageiros <span style="opacity:.6;font-weight:500">1</span></button>
 <button type="button" class="chip" data-cat="carga" aria-pressed="false">Carga <span style="opacity:.6;font-weight:500">4</span></button>
+</div>
+<label class="only-av"><input type="checkbox" id="only-av"> Só disponíveis</label>
 
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px">
+<div id="fleet-grid" aria-live="polite" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:24px">
 
 <article class="card" data-cat="eventos" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
 <div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
@@ -288,10 +304,7 @@ Peça orçamento
 <div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
 
 
-<div class="ph" style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#5B6B88">
-<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 9l2 5v3H3z"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></svg>
-<span style="font-size:11px;letter-spacing:.24em;font-weight:600">IMAGEM EM BREVE</span>
-</div>
+<img loading="lazy" src="img/fortuner.jpg" alt="Toyota Fortuner" style="width:100%;height:100%;object-fit:cover">
 
 <span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 04</span>
 <span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
@@ -534,10 +547,7 @@ Peça orçamento
 <div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
 
 
-<div class="ph" style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#5B6B88">
-<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 9l2 5v3H3z"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></svg>
-<span style="font-size:11px;letter-spacing:.24em;font-weight:600">IMAGEM EM BREVE</span>
-</div>
+<img loading="lazy" src="img/faw.jpg" alt="FAW" style="width:100%;height:100%;object-fit:cover">
 
 <span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 13</span>
 <span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
@@ -591,10 +601,7 @@ Peça orçamento
 <div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
 
 
-<div class="ph" style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#5B6B88">
-<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 9l2 5v3H3z"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></svg>
-<span style="font-size:11px;letter-spacing:.24em;font-weight:600">IMAGEM EM BREVE</span>
-</div>
+<img loading="lazy" src="img/hino700.jpg" alt="Hino 700" style="width:100%;height:100%;object-fit:cover">
 
 <span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 15</span>
 <span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
@@ -669,8 +676,8 @@ Peça orçamento
 </div>
 <div style="display:flex;gap:12px;flex-wrap:wrap">
 <a class="btn" href="https://wa.me/258840000000" style="background:#fff;color:#0B1B3A;padding:18px 28px;border-radius:999px;font-weight:700;font-size:16px;min-height:56px;display:flex;align-items:center;gap:10px">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp 84 000 0000</a>
-<a class="btn" href="tel:+258870000000" style="border:1.5px solid rgba(255,255,255,.6);color:#fff;padding:18px 28px;border-radius:999px;font-weight:600;font-size:16px;min-height:56px;display:flex;align-items:center">Ligar 87 000 0000</a>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp <span data-s="phone1short">84 000 0000</span></a>
+<a class="btn" href="tel:+258870000000" data-tel="phone2" style="border:1.5px solid rgba(255,255,255,.6);color:#fff;padding:18px 28px;border-radius:999px;font-weight:600;font-size:16px;min-height:56px;display:flex;align-items:center">Ligar <span data-s="phone2short">87 000 0000</span></a>
 </div>
 </div>
 </section>
@@ -684,11 +691,11 @@ Peça orçamento
 <p style="margin:0;font-size:14px;line-height:1.7">Estamos aqui para tornar a sua experiência de aluguer simples, conveniente e eficiente.</p>
 </div>
 <div style="flex:1 1 560px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;font-size:14px">
-<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">TELEFONE / WHATSAPP</div><a href="tel:+258840000000" style="color:#fff">+258 84 000 0000</a><br><a href="tel:+258870000000" style="color:#fff">87 000 0000</a></div>
-<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">E-MAIL</div><a href="mailto:geral@aluguercarro.co.mz" style="color:#fff">geral@aluguercarro.co.mz</a></div>
-<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">INSTAGRAM</div><a href="https://instagram.com/aluguercarro" style="color:#fff">@aluguercarro</a></div>
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">TELEFONE / WHATSAPP</div><a href="tel:+258840000000" data-tel="phone1" style="color:#fff" data-s="phone1">+258 84 000 0000</a><br><a href="tel:+258870000000" data-tel="phone2" style="color:#fff" data-s="phone2">+258 87 000 0000</a></div>
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">E-MAIL</div><a href="mailto:geral@aluguercarro.co.mz" data-mail style="color:#fff" data-s="email">geral@aluguercarro.co.mz</a></div>
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">INSTAGRAM</div><a href="https://instagram.com/aluguercarro" data-ig style="color:#fff">@<span data-s="instagram">aluguercarro</span></a></div>
 <div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">WEBSITE</div><a href="https://www.aluguercarro.co.mz" style="color:#fff">www.aluguercarro.co.mz</a></div>
-<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">MORADA</div><span style="color:#fff">Avenida Exemplo, Nº 000, Maputo, Moçambique</span></div>
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">MORADA</div><span style="color:#fff" data-s="address">Avenida Exemplo, Nº 000, Maputo, Moçambique</span></div>
 </div>
 </div>
 <div style="border-top:1px solid rgba(255,255,255,.1);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#7F92B8">
@@ -698,10 +705,6 @@ Peça orçamento
 </div>
 </footer>
 </div>
-<script>
-document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){
- var c=b.dataset.cat;document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
- document.querySelectorAll('article[data-cat]').forEach(function(a){a.style.display=(c==='all'||a.dataset.cat===c)?'':'none'});});});
-</script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
