@@ -39,6 +39,7 @@
       backdrop.addEventListener('click', function () { setMenu(false); });
       document.body.appendChild(backdrop);
     } else if (!open && backdrop) { backdrop.remove(); backdrop = null; }
+    if (typeof setSticky === 'function') setSticky();
   }
   if (burger) {
     burger.addEventListener('click', function () { setMenu(burger.getAttribute('aria-expanded') !== 'true'); });
@@ -124,6 +125,7 @@
       ? list.map(function (v) { return card(v, vehicles.indexOf(v)); }).join('')
       : '<div class="fleet-empty">Nenhuma viatura disponível nesta categoria de momento. <a href="' + esc(waLink('Olá AluguerCarro, procuro uma viatura.')) + '">Fale connosco</a> e encontramos uma solução.</div>';
     renderChips();
+    if (carousels.fleet) carousels.fleet.refresh();
   }
 
   function applyStatic() {
@@ -131,6 +133,7 @@
     grid.querySelectorAll('article[data-cat]').forEach(function (a) {
       a.style.display = (state.cat === 'all' || a.getAttribute('data-cat') === state.cat) ? '' : 'none';
     });
+    if (carousels.fleet) carousels.fleet.refresh();
   }
 
   if (cats) cats.addEventListener('click', function (e) {
@@ -140,6 +143,85 @@
     vehicles ? render() : applyStatic();
   });
   if (onlyAv) onlyAv.addEventListener('change', function () { state.onlyAv = onlyAv.checked; if (vehicles) render(); });
+
+
+  /* ---------- Carrossel (telemóvel/tablet) ---------- */
+  var mq = window.matchMedia('(max-width:900px)');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ARROW_L = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>';
+  var ARROW_R = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+  function Carousel(el, label) {
+    var ctrl = document.createElement('div');
+    ctrl.className = 'car-ctrl';
+    ctrl.innerHTML = '<div class="car-hint">DESLIZE PARA VER MAIS ' + ARROW_R + '</div>' +
+      '<div class="car-row"><button type="button" class="car-btn" data-d="-1" aria-label="Anterior">' + ARROW_L + '</button>' +
+      '<div class="car-bar" aria-hidden="true"><i></i></div><span class="car-count" aria-live="polite"></span>' +
+      '<button type="button" class="car-btn" data-d="1" aria-label="Seguinte">' + ARROW_R + '</button></div>';
+    el.parentNode.insertBefore(ctrl, el.nextSibling);
+    el.setAttribute('aria-roledescription', 'carrossel');
+    el.setAttribute('aria-label', label);
+    var hint = ctrl.querySelector('.car-hint'), bar = ctrl.querySelector('.car-bar i'), count = ctrl.querySelector('.car-count');
+    var prev = ctrl.querySelector('[data-d="-1"]'), next = ctrl.querySelector('[data-d="1"]');
+    var idx = 0, ticking = false, lastTouch = 0, inView = false, timer = null;
+    function items() { return Array.prototype.filter.call(el.children, function (c) { return c.offsetParent !== null && !c.classList.contains('fleet-empty'); }); }
+    function update() {
+      ticking = false;
+      var list = items(), n = list.length; if (!n) { ctrl.style.visibility = 'hidden'; return; }
+      ctrl.style.visibility = '';
+      var mid = el.scrollLeft + el.clientWidth / 2, best = 0, bd = Infinity;
+      list.forEach(function (c, i) { var d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid); if (d < bd) { bd = d; best = i; } });
+      idx = best;
+      list.forEach(function (c, i) { c.classList.toggle('is-active', i === idx); });
+      bar.style.width = ((idx + 1) / n * 100) + '%';
+      count.textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0');
+      prev.disabled = idx === 0; next.disabled = idx === n - 1;
+    }
+    function go(i, smooth) {
+      var list = items(); if (!list.length) return;
+      i = (i + list.length) % list.length;
+      var c = list[i];
+      el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.offsetWidth) / 2, behavior: smooth === false || reduce ? 'auto' : 'smooth' });
+    }
+    function userAct() { lastTouch = Date.now(); hint.classList.add('gone'); }
+    el.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    ['pointerdown', 'touchstart', 'wheel'].forEach(function (ev) { el.addEventListener(ev, userAct, { passive: true }); });
+    ctrl.addEventListener('click', function (e) { var b = e.target.closest('.car-btn'); if (!b) return; userAct(); go(idx + Number(b.dataset.d)); });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[0].isIntersecting; }, { threshold: .5 }).observe(el);
+    function tick() {
+      if (reduce || !mq.matches || !inView || document.hidden || Date.now() - lastTouch < 9000) return;
+      go(idx + 1);
+    }
+    function start() { clearInterval(timer); timer = setInterval(tick, 4200); }
+    start();
+    el.classList.add('ready');
+    mq.addEventListener ? mq.addEventListener('change', update) : mq.addListener(update);
+    window.addEventListener('resize', update);
+    setTimeout(update, 50);
+    return { refresh: function () { el.scrollLeft = 0; setTimeout(update, 30); } };
+  }
+  var carousels = {};
+  var svcGrid = document.getElementById('services-grid');
+  if (svcGrid) carousels.svc = Carousel(svcGrid, 'Serviços');
+  var fleetGridEl = document.getElementById('fleet-grid');
+  if (fleetGridEl) carousels.fleet = Carousel(fleetGridEl, 'Frota');
+
+  /* ---------- Botão fixo em baixo ---------- */
+  var sticky = document.querySelector('.sticky-cta');
+  var heroEl = document.getElementById('topo'), footEl = document.getElementById('contacto');
+  var heroOut = false, footIn = false, fleetIn = false;
+  function setSticky() {
+    if (!sticky) return;
+    var on = heroOut && !footIn && !fleetIn && !(burger && burger.getAttribute('aria-expanded') === 'true');
+    sticky.classList.toggle('show', on);
+    sticky.setAttribute('aria-hidden', on ? 'false' : 'true');
+    sticky.tabIndex = on ? 0 : -1;
+  }
+  if (sticky && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { heroOut = !es[0].isIntersecting; setSticky(); }, { threshold: 0, rootMargin: '-120px 0px 0px 0px' }).observe(heroEl);
+    new IntersectionObserver(function (es) { footIn = es[0].isIntersecting; setSticky(); }).observe(footEl);
+    new IntersectionObserver(function (es) { fleetIn = es[0].isIntersecting; setSticky(); }, { rootMargin: '-35% 0px -35% 0px' }).observe(document.getElementById('fleet-grid'));
+    if (burger) burger.addEventListener('click', function () { setTimeout(setSticky, 0); });
+  }
 
   fetch('/api/fleet', { headers: { Accept: 'application/json' } })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
