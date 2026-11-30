@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AluguerCarro — Aluguer de Viaturas em Maputo</title>
+<meta name="description" content="Aluguer de viaturas e transportes em Maputo: ligeiros, SUV, pick-ups 4x4, mini bus, limousine e camiões de carga. Com ou sem motorista. Planos diários, semanais, mensais e anuais.">
+<meta property="og:title" content="AluguerCarro — O carro certo, para cada caminho.">
+<meta property="og:description" content="Aluguer de viaturas e transportes para particulares e empresas, com ou sem motorista.">
+<meta property="og:image" content="img/palisade.jpg">
+<meta name="theme-color" content="#1652C4">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F5FA}
+*{box-sizing:border-box}
+a{color:#1652C4;text-decoration:none}a:hover{color:#0E3E9A}
+.hero-bg{background-image:linear-gradient(90deg,rgba(7,22,52,.92) 0%,rgba(7,22,52,.72) 42%,rgba(7,22,52,.05) 75%),url(img/palisade.jpg);background-size:cover;background-position:center right}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px -20px rgba(14,40,100,.35)}
+.btn{transition:background .2s ease,transform .2s ease}.btn:hover{transform:translateY(-2px)}
+.ph{background:repeating-linear-gradient(135deg,#E6ECF7 0 12px,#DDE5F3 12px 24px)}
+</style>
+<style>
+html{scroll-behavior:smooth}
+.chip{font-family:inherit;cursor:pointer;min-height:44px;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;background:#fff;color:#34425E;border:1.5px solid #DCE3F0;transition:all .2s}
+.chip:hover{border-color:#1652C4}
+.chip.on{background:#0B1B3A;color:#fff;border-color:#0B1B3A}
+@media (max-width:720px){header nav{display:none!important}header>div{flex-wrap:nowrap!important;padding:10px 16px!important}header .btn{padding:10px 14px!important;font-size:13px!important;white-space:nowrap}header a>span:nth-child(2)>span:last-child{display:none}.hero-bg{background-image:linear-gradient(180deg,rgba(7,22,52,.78),rgba(7,22,52,.92)),url(img/palisade.jpg)!important}#topo>div{padding:72px 20px 120px!important}}
+</style>
+</head>
+<body>
+<div style="font-family:'Poppins',system-ui,sans-serif;color:#0B1B3A;background:#F3F5FA;min-height:100vh">
+
+<!-- NAV -->
+<header style="position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid #E3E8F2">
+<div style="max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+<a href="#topo" style="display:flex;align-items:center;gap:12px;color:#0B1B3A">
+<span style="width:44px;height:44px;border-radius:12px;background:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 9l2 5v3h-2"/><path d="M5 17H3v-3h18"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/><path d="M5 21h14" stroke-dasharray="2 2"/></svg>
+</span>
+<span style="display:flex;flex-direction:column;line-height:1.1">
+<span style="font-size:20px"><b style="font-weight:700;color:#1652C4">Aluguer</b><span style="font-weight:400">Carro</span></span>
+<span style="font-size:9px;letter-spacing:.28em;color:#5B6B88;font-weight:500">ALUGUER DE VIATURAS</span>
+</span>
+</a>
+<nav style="display:flex;gap:28px;flex-wrap:wrap;font-size:14px;font-weight:500">
+<a href="#servicos" style="color:#34425E">Serviços</a>
+<a href="#frota" style="color:#34425E">Frota</a>
+<a href="#planos" style="color:#34425E">Planos</a>
+<a href="#sobre" style="color:#34425E">Quem somos</a>
+<a href="#contacto" style="color:#34425E">Contacto</a>
+</nav>
+<a class="btn" href="https://wa.me/258840000000" style="display:flex;align-items:center;gap:8px;background:#1652C4;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:600;min-height:44px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+Peça orçamento
+</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="topo" class="hero-bg" style="color:#fff">
+<div style="max-width:1240px;margin:0 auto;padding:120px 24px 140px;display:flex;flex-direction:column;gap:28px">
+<span style="align-self:flex-start;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 16px;border-radius:999px;font-size:13px;font-weight:500;letter-spacing:.04em">
+<span style="width:8px;height:8px;border-radius:50%;background:#5FD38D"></span>Frota disponível · Maputo · Edição 2026
+</span>
+<h1 style="margin:0;font-size:clamp(40px,6vw,76px);line-height:1.04;font-weight:800;letter-spacing:-.02em;max-width:720px">O carro certo,<br><span style="color:#8DB4FF">para cada caminho.</span></h1>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#D3DDF0;max-width:560px;font-weight:300">Aluguer de viaturas e soluções de transporte para particulares e empresas — com ou sem motorista. Mobilidade com confiança, conforto e segurança.</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:8px">
+<a class="btn" href="#frota" style="background:#fff;color:#0B1B3A;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;min-height:52px;display:flex;align-items:center;gap:10px">Ver a frota
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn" href="https://wa.me/258840000000" style="border:1.5px solid rgba(255,255,255,.55);color:#fff;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;min-height:52px;display:flex;align-items:center;gap:10px">WhatsApp 84 000 0000</a>
+</div>
+</div>
+</section>
+
+<!-- QUICK FACTS -->
+<section style="max-width:1240px;margin:-64px auto 0;padding:0 24px;position:relative;z-index:2">
+<div style="background:#fff;border-radius:24px;box-shadow:0 30px 60px -30px rgba(14,40,100,.35);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));overflow:hidden">
+<div style="padding:28px 30px;border-right:1px solid #EDF0F6"><div style="font-size:40px;font-weight:800;color:#1652C4;line-height:1">15</div><div style="font-size:14px;font-weight:600;margin-top:8px">Viaturas na frota</div><div style="font-size:13px;color:#5B6B88">Ligeiros · SUV · Pick-ups · Carga</div></div>
+<div style="padding:28px 30px;border-right:1px solid #EDF0F6"><div style="font-size:22px;font-weight:700;color:#1652C4">Diário</div><div style="font-size:14px;font-weight:600;margin-top:8px">Planos flexíveis</div><div style="font-size:13px;color:#5B6B88">Semanal · Mensal · Anual</div></div>
+<div style="padding:28px 30px;border-right:1px solid #EDF0F6"><div style="font-size:22px;font-weight:700;color:#1652C4">Motorista</div><div style="font-size:14px;font-weight:600;margin-top:8px">Opcional</div><div style="font-size:13px;color:#5B6B88">Conduza você ou nós conduzimos</div></div>
+<div style="padding:28px 30px"><div style="font-size:22px;font-weight:700;color:#1652C4">Entrega</div><div style="font-size:14px;font-weight:600;margin-top:8px">E recolha da viatura</div><div style="font-size:13px;color:#5B6B88">Onde e quando precisar</div></div>
+</div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" style="max-width:1240px;margin:0 auto;padding:120px 24px 40px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:48px">
+<div><div style="font-size:12px;letter-spacing:.3em;color:#1652C4;font-weight:600">OS NOSSOS SERVIÇOS</div>
+<h2 style="margin:12px 0 0;font-size:clamp(32px,4vw,48px);font-weight:700;letter-spacing:-.02em;line-height:1.1">Tudo o que precisa<br><span style="font-weight:300">para se mover.</span></h2></div>
+<p style="margin:0;max-width:420px;font-size:16px;line-height:1.7;color:#4A5875">Para além do aluguer diário, oferecemos pacotes <b style="color:#0B1B3A">semanais, mensais e anuais</b> e soluções de transporte à medida de cada cliente.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+
+<div class="card" style="background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1px solid #E6EBF4">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<span style="width:54px;height:54px;border-radius:16px;background:#EAF0FC;color:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 7a4 4 0 1 1-3.5 6H9l-2 2-2-2 2-2h4.5A4 4 0 0 1 15 7z"/></svg>
+</span>
+<span style="font-size:13px;font-weight:600;color:#A9B8D6">01</span>
+</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;line-height:1.3">Aluguer de Viaturas</h3>
+<p style="margin:0;font-size:14px;line-height:1.65;color:#5B6B88">Ligeiros, SUV e pick-ups com planos diários, semanais, mensais e anuais.</p>
+</div>
+
+<div class="card" style="background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1px solid #E6EBF4">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<span style="width:54px;height:54px;border-radius:16px;background:#EAF0FC;color:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5l6.5 1.5M20.5 10.5L14 12M12 14v7"/></svg>
+</span>
+<span style="font-size:13px;font-weight:600;color:#A9B8D6">02</span>
+</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;line-height:1.3">Com ou Sem Motorista</h3>
+<p style="margin:0;font-size:14px;line-height:1.65;color:#5B6B88">Conduza você ou conte com os nossos motoristas profissionais.</p>
+</div>
+
+<div class="card" style="background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1px solid #E6EBF4">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<span style="width:54px;height:54px;border-radius:16px;background:#EAF0FC;color:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l6-4v17M10 21h10V11l-6-3M14 12v.01M14 16v.01M17 14v.01M17 18v.01"/></svg>
+</span>
+<span style="font-size:13px;font-weight:600;color:#A9B8D6">03</span>
+</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;line-height:1.3">Frotas para Empresas</h3>
+<p style="margin:0;font-size:14px;line-height:1.65;color:#5B6B88">Contratos de curto e longo prazo à medida da sua empresa.</p>
+</div>
+
+<div class="card" style="background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1px solid #E6EBF4">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<span style="width:54px;height:54px;border-radius:16px;background:#EAF0FC;color:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6 0a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM10 3l2 3 2-3"/></svg>
+</span>
+<span style="font-size:13px;font-weight:600;color:#A9B8D6">04</span>
+</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;line-height:1.3">Casamentos &amp; Eventos</h3>
+<p style="margin:0;font-size:14px;line-height:1.65;color:#5B6B88">Limousines e viaturas de luxo para ocasiões especiais e protocolo.</p>
+</div>
+
+<div class="card" style="background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1px solid #E6EBF4">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<span style="width:54px;height:54px;border-radius:16px;background:#EAF0FC;color:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 20a6 6 0 0 1 12 0M16 4.5a3.5 3.5 0 0 1 0 6.5M21 20a6 6 0 0 0-3.5-5.5"/></svg>
+</span>
+<span style="font-size:13px;font-weight:600;color:#A9B8D6">05</span>
+</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;line-height:1.3">Transporte de Colaboradores</h3>
+<p style="margin:0;font-size:14px;line-height:1.65;color:#5B6B88">Recolha e transporte diário de equipas com pontualidade.</p>
+</div>
+
+<div class="card" style="background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1px solid #E6EBF4">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<span style="width:54px;height:54px;border-radius:16px;background:#EAF0FC;color:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a1 1 0 0 1 1 1v12H4V5a1 1 0 0 1 1-1zM4 11h16M7 17v3M17 17v3M8 14h.01M16 14h.01"/></svg>
+</span>
+<span style="font-size:13px;font-weight:600;color:#A9B8D6">06</span>
+</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;line-height:1.3">Passageiros &amp; Turismo</h3>
+<p style="margin:0;font-size:14px;line-height:1.65;color:#5B6B88">Transferes, excursões e grupos com conforto e segurança.</p>
+</div>
+
+<div class="card" style="background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1px solid #E6EBF4">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<span style="width:54px;height:54px;border-radius:16px;background:#EAF0FC;color:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
+</span>
+<span style="font-size:13px;font-weight:600;color:#A9B8D6">07</span>
+</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;line-height:1.3">Transporte de Carga</h3>
+<p style="margin:0;font-size:14px;line-height:1.65;color:#5B6B88">Mercadorias, mudanças, materiais e equipamentos.</p>
+</div>
+
+<div class="card" style="background:#fff;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1px solid #E6EBF4">
+<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<span style="width:54px;height:54px;border-radius:16px;background:#EAF0FC;color:#1652C4;display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12zm0-9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>
+</span>
+<span style="font-size:13px;font-weight:600;color:#A9B8D6">08</span>
+</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;line-height:1.3">Entrega &amp; Recolha</h3>
+<p style="margin:0;font-size:14px;line-height:1.65;color:#5B6B88">Entregamos e recolhemos a viatura onde e quando precisar.</p>
+</div>
+
+</div>
+</section>
+
+<!-- FROTA -->
+<section id="frota" style="max-width:1240px;margin:0 auto;padding:100px 24px 40px">
+<div style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:36px">
+<div style="font-size:12px;letter-spacing:.3em;color:#1652C4;font-weight:600">A NOSSA FROTA 2026</div>
+<h2 style="margin:0;font-size:clamp(32px,4vw,48px);font-weight:700;letter-spacing:-.02em;line-height:1.1">15 viaturas. <span style="font-weight:300">Uma para cada missão.</span></h2>
+<p style="margin:0;max-width:560px;font-size:16px;line-height:1.7;color:#4A5875">Da limousine para o seu casamento ao camião pesado para a sua logística — escolha a categoria.</p>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:40px">
+<button type="button" class="chip on" data-cat="all" aria-pressed="true">Todas <span style="opacity:.6;font-weight:500">15</span></button>
+<button type="button" class="chip" data-cat="eventos" aria-pressed="false">Eventos <span style="opacity:.6;font-weight:500">1</span></button>
+<button type="button" class="chip" data-cat="ligeiros" aria-pressed="false">Ligeiros &amp; SUV <span style="opacity:.6;font-weight:500">4</span></button>
+<button type="button" class="chip" data-cat="pickups" aria-pressed="false">Pick-ups 4x4 <span style="opacity:.6;font-weight:500">5</span></button>
+<button type="button" class="chip" data-cat="passageiros" aria-pressed="false">Passageiros <span style="opacity:.6;font-weight:500">1</span></button>
+<button type="button" class="chip" data-cat="carga" aria-pressed="false">Carga <span style="opacity:.6;font-weight:500">4</span></button>
+
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px">
+
+<article class="card" data-cat="eventos" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/limousine.jpg" alt="Limousine" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 01</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">EVENTOS &amp; CERIMÓNIAS</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Limousine</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Luxo &amp; Eventos</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Elegância, conforto e exclusividade para casamentos, galas, aniversários e receções de convidados especiais.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Capacidade</div><div style="font-size:13px;font-weight:600">Grupo VIP</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Casamentos e galas</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Limousine" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="ligeiros" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/ractis.jpg" alt="Toyota Ractis" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 02</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">LIGEIROS &amp; SUV</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Toyota Ractis</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Compacto 5 lugares</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Compacto, económico e fácil de conduzir. Baixo consumo e espaço interior surpreendente.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Lugares</div><div style="font-size:13px;font-weight:600">5 lugares</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Cidade e dia a dia</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Toyota%20Ractis" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="ligeiros" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/xtrail.jpg" alt="Nissan X-Trail" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 03</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">LIGEIROS &amp; SUV</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Nissan X-Trail</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">SUV Familiar</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">SUV moderno e versátil: condução suave na cidade e espaço para viagens em família.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Lugares</div><div style="font-size:13px;font-weight:600">5 lugares</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Família e viagem</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Nissan%20X-Trail" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="ligeiros" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+
+<div class="ph" style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#5B6B88">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 9l2 5v3H3z"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></svg>
+<span style="font-size:11px;letter-spacing:.24em;font-weight:600">IMAGEM EM BREVE</span>
+</div>
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 04</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">LIGEIROS &amp; SUV</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Toyota Fortuner</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">SUV 4x4 · 7 lugares</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">SUV robusto e espaçoso, preparado para estrada e terra batida. Conforto e potência para viagens longas.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Lugares</div><div style="font-size:13px;font-weight:600">7 lugares</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Viagens longas</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Toyota%20Fortuner" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="ligeiros" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/palisade.jpg" alt="Hyundai Palisade" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 05</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">LIGEIROS &amp; SUV</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Hyundai Palisade</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">SUV Premium</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Design imponente, interior requintado e tecnologia de última geração. Perfeito para executivos e protocolo.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Lugares</div><div style="font-size:13px;font-weight:600">7 lugares</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Executivos e eventos</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Hyundai%20Palisade" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="pickups" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/dmax.jpg" alt="Isuzu D-Max" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 06</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">PICK-UPS 4X4</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Isuzu D-Max</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Pick-up 4x4</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Resistente e fiável, pronta para qualquer terreno. Ideal para projetos, obras e trabalho de campo.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Tração</div><div style="font-size:13px;font-weight:600">4x4 · Dupla cabine</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Trabalho e obra</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Isuzu%20D-Max" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="pickups" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/bt50.jpg" alt="Mazda BT-50" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 07</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">PICK-UPS 4X4</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Mazda BT-50</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Pick-up 4x4</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Design arrojado com robustez de verdadeira pick-up. Conforto de SUV e força para o trabalho exigente.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Tração</div><div style="font-size:13px;font-weight:600">4x4 · Dupla cabine</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Trabalho e lazer</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Mazda%20BT-50" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="pickups" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/hilux.jpg" alt="Toyota Hilux GD6" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 08</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">PICK-UPS 4X4</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Toyota Hilux GD6</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Pick-up 4x4</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">A lendária robustez Toyota, de confiança total para longas distâncias e estradas difíceis.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Tração</div><div style="font-size:13px;font-weight:600">4x4 · Dupla cabine</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Qualquer terreno</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Toyota%20Hilux%20GD6" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="pickups" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/ranger.jpg" alt="Ford Ranger" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 09</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">PICK-UPS 4X4</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Ford Ranger</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Pick-up 4x4</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Potente, tecnológica e confortável. Capacidade de carga e desempenho fora de estrada.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Tração</div><div style="font-size:13px;font-weight:600">4x4 · Dupla cabine</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Trabalho e viagem</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Ford%20Ranger" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="pickups" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/hardbody.jpg" alt="Nissan Hardbody" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 10</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">PICK-UPS 4X4</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Nissan Hardbody</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Pick-up Dupla Cabine</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Simples, resistente e económica. Ideal para logística, equipamentos e uso diário.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Tração</div><div style="font-size:13px;font-weight:600">Dupla cabine</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Trabalho diário</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Nissan%20Hardbody" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="passageiros" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/minibus.jpg" alt="Toyota Mini Bus" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 11</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">PASSAGEIROS</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Toyota Mini Bus</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">15 lugares</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Transporte confortável e seguro para colaboradores, excursões, eventos e transferes de aeroporto.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Lugares</div><div style="font-size:13px;font-weight:600">15 lugares</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Grupos e equipas</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Toyota%20Mini%20Bus" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="carga" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/elf.jpg" alt="Isuzu Elf" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 12</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">TRANSPORTE DE CARGA</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Isuzu Elf</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Camião Ligeiro</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Ágil e económico, ideal para mudanças, distribuição urbana e mercadorias de pequeno e médio volume.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Carroçaria</div><div style="font-size:13px;font-weight:600">Caixa aberta</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Entregas urbanas</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Isuzu%20Elf" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="carga" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+
+<div class="ph" style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#5B6B88">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 9l2 5v3H3z"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></svg>
+<span style="font-size:11px;letter-spacing:.24em;font-weight:600">IMAGEM EM BREVE</span>
+</div>
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 13</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">TRANSPORTE DE CARGA</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">FAW</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Camião de Carga</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Robusto e eficiente para mercadorias, materiais de construção e equipamentos, em cidade ou longa distância.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Capacidade</div><div style="font-size:13px;font-weight:600">Média / pesada</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Mercadorias</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20FAW" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="carga" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+<img loading="lazy" src="img/hinoranger.jpg" alt="Hino Ranger" style="width:100%;height:100%;object-fit:cover">
+
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 14</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">TRANSPORTE DE CARGA</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Hino Ranger</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Camião Médio</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Porte médio, fiável e versátil. Indicado para materiais de construção, equipamentos e cargas volumosas.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Carroçaria</div><div style="font-size:13px;font-weight:600">Caixa aberta</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Materiais e equipamentos</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Hino%20Ranger" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+<article class="card" data-cat="carga" style="background:#fff;border-radius:24px;overflow:hidden;border:1px solid #E6EBF4;display:flex;flex-direction:column">
+<div style="position:relative;height:220px;background:#EEF2F9;display:flex;align-items:center;justify-content:center">
+
+
+<div class="ph" style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#5B6B88">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l2-5a2 2 0 0 1 2-1.3h10A2 2 0 0 1 19 9l2 5v3H3z"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></svg>
+<span style="font-size:11px;letter-spacing:.24em;font-weight:600">IMAGEM EM BREVE</span>
+</div>
+
+<span style="position:absolute;top:16px;left:16px;background:rgba(11,27,58,.85);color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px">Nº 15</span>
+<span style="position:absolute;top:16px;right:16px;background:#fff;color:#1A7F4B;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;display:flex;align-items:center;gap:6px"><span style="width:6px;height:6px;border-radius:50%;background:#2FB46B"></span>DISPONÍVEL</span>
+</div>
+<div style="padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+<div>
+<div style="font-size:11px;letter-spacing:.2em;color:#1652C4;font-weight:600">TRANSPORTE DE CARGA</div>
+<h3 style="margin:6px 0 0;font-size:22px;font-weight:700;letter-spacing:-.01em">Hino 700</h3>
+<div style="font-size:14px;color:#5B6B88;margin-top:2px">Camião Pesado</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#4A5875">Alta capacidade para grandes volumes e longas distâncias. Potência para a logística mais exigente.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Capacidade</div><div style="font-size:13px;font-weight:600">Grande tonelagem</div></div>
+<div style="background:#F4F7FC;border-radius:12px;padding:10px 12px"><div style="font-size:11px;color:#6A7894">Ideal para</div><div style="font-size:13px;font-weight:600">Cargas pesadas</div></div>
+</div>
+<div style="margin-top:auto;padding-top:14px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:center;gap:12px">
+<div><div style="font-size:11px;color:#6A7894">Preço</div><div style="font-size:16px;font-weight:700">Sob consulta</div></div>
+<a class="btn" href="https://wa.me/258840000000?text=Ol%C3%A1%20AluguerCarro%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%3A%20Hino%20700" style="background:#1652C4;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center">Peça orçamento</a>
+</div>
+</div>
+</article>
+
+</div>
+<p style="text-align:center;font-size:13px;color:#6A7894;margin:28px 0 0">*Valor sujeito ao período, destino e tipo de serviço.</p>
+</section>
+
+<!-- PLANOS -->
+<section id="planos" style="max-width:1240px;margin:0 auto;padding:100px 24px 40px">
+<div style="background:#0B1B3A;border-radius:32px;padding:clamp(36px,5vw,64px);color:#fff;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 340px;display:flex;flex-direction:column;gap:16px">
+<div style="font-size:12px;letter-spacing:.3em;color:#8DB4FF;font-weight:600">PLANOS FLEXÍVEIS</div>
+<h2 style="margin:0;font-size:clamp(30px,3.6vw,44px);font-weight:700;line-height:1.12;letter-spacing:-.02em">Alugue pelo tempo que precisar.</h2>
+<p style="margin:0;font-size:16px;line-height:1.7;color:#B9C6E0">Do aluguer de um dia a contratos anuais para frotas de empresa. Com ou sem motorista, com entrega e recolha onde estiver.</p>
+</div>
+<div style="flex:1 1 480px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
+<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px"><div style="font-size:24px;font-weight:700">Diário</div><div style="font-size:14px;color:#B9C6E0;margin-top:6px">Deslocações, viagens e eventos pontuais.</div></div>
+<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px"><div style="font-size:24px;font-weight:700">Semanal</div><div style="font-size:14px;color:#B9C6E0;margin-top:6px">Missões de trabalho e férias em família.</div></div>
+<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px"><div style="font-size:24px;font-weight:700">Mensal</div><div style="font-size:14px;color:#B9C6E0;margin-top:6px">Projetos, obras e necessidades contínuas.</div></div>
+<div style="background:#1652C4;border-radius:20px;padding:24px"><div style="font-size:24px;font-weight:700">Anual</div><div style="font-size:14px;color:#DCE6FF;margin-top:6px">Frotas para empresas, contratos de longo prazo.</div></div>
+</div>
+</div>
+</section>
+
+<!-- QUEM SOMOS -->
+<section id="sobre" style="max-width:1240px;margin:0 auto;padding:100px 24px 40px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 440px;position:relative;min-height:440px;border-radius:28px;overflow:hidden">
+<img src="img/limousine.jpg" alt="Limousine AluguerCarro para casamentos e eventos" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+<div style="position:absolute;left:20px;bottom:20px;right:20px;background:rgba(255,255,255,.95);border-radius:18px;padding:18px 22px;display:flex;align-items:center;gap:14px">
+<span style="width:44px;height:44px;border-radius:12px;background:#1652C4;color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+<div><div style="font-size:15px;font-weight:600">A viatura certa, no momento certo.</div><div style="font-size:13px;color:#5B6B88">Serviço simples, flexível e de confiança.</div></div>
+</div>
+</div>
+<div style="flex:1 1 460px;display:flex;flex-direction:column;gap:20px">
+<div style="font-size:12px;letter-spacing:.3em;color:#1652C4;font-weight:600">QUEM SOMOS</div>
+<h2 style="margin:0;font-size:clamp(30px,3.6vw,44px);font-weight:700;line-height:1.12;letter-spacing:-.02em">Mobilidade com confiança, conforto e segurança.</h2>
+<p style="margin:0;font-size:16px;line-height:1.75;color:#4A5875">A <b style="color:#0B1B3A">AluguerCarro</b> é uma empresa dedicada ao aluguer de viaturas e a soluções de transporte para particulares e empresas. Dispomos de uma frota diversificada, desde ligeiros económicos e SUV de gama alta a pick-ups 4x4, mini buses, limousine e camiões de carga.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px">
+<div style="display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E6EBF4;border-radius:16px;padding:16px 18px;font-weight:600;font-size:15px"><span style="width:10px;height:10px;border-radius:3px;background:#1652C4"></span>Segurança</div>
+<div style="display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E6EBF4;border-radius:16px;padding:16px 18px;font-weight:600;font-size:15px"><span style="width:10px;height:10px;border-radius:3px;background:#1652C4"></span>Pontualidade</div>
+<div style="display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E6EBF4;border-radius:16px;padding:16px 18px;font-weight:600;font-size:15px"><span style="width:10px;height:10px;border-radius:3px;background:#1652C4"></span>Qualidade</div>
+<div style="display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E6EBF4;border-radius:16px;padding:16px 18px;font-weight:600;font-size:15px"><span style="width:10px;height:10px;border-radius:3px;background:#1652C4"></span>Proximidade</div>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section style="max-width:1240px;margin:0 auto;padding:100px 24px">
+<div style="background:#1652C4;border-radius:32px;padding:clamp(36px,5vw,64px);color:#fff;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 420px">
+<h2 style="margin:0;font-size:clamp(28px,3.4vw,42px);font-weight:700;line-height:1.15;letter-spacing:-.02em">Precisa de uma solução personalizada?</h2>
+<p style="margin:12px 0 0;font-size:17px;line-height:1.6;color:#DCE6FF">Fale connosco e montamos o plano ideal para si ou para a sua empresa.</p>
+</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a class="btn" href="https://wa.me/258840000000" style="background:#fff;color:#0B1B3A;padding:18px 28px;border-radius:999px;font-weight:700;font-size:16px;min-height:56px;display:flex;align-items:center;gap:10px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp 84 000 0000</a>
+<a class="btn" href="tel:+258870000000" style="border:1.5px solid rgba(255,255,255,.6);color:#fff;padding:18px 28px;border-radius:999px;font-weight:600;font-size:16px;min-height:56px;display:flex;align-items:center">Ligar 87 000 0000</a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contacto" style="background:#071634;color:#B9C6E0">
+<div style="max-width:1240px;margin:0 auto;padding:72px 24px 32px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between">
+<div style="flex:1 1 280px;max-width:360px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:24px;color:#fff"><b style="font-weight:700;color:#8DB4FF">Aluguer</b>Carro</span>
+<p style="margin:0;font-size:14px;line-height:1.7">Estamos aqui para tornar a sua experiência de aluguer simples, conveniente e eficiente.</p>
+</div>
+<div style="flex:1 1 560px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;font-size:14px">
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">TELEFONE / WHATSAPP</div><a href="tel:+258840000000" style="color:#fff">+258 84 000 0000</a><br><a href="tel:+258870000000" style="color:#fff">87 000 0000</a></div>
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">E-MAIL</div><a href="mailto:geral@aluguercarro.co.mz" style="color:#fff">geral@aluguercarro.co.mz</a></div>
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">INSTAGRAM</div><a href="https://instagram.com/aluguercarro" style="color:#fff">@aluguercarro</a></div>
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">WEBSITE</div><a href="https://www.aluguercarro.co.mz" style="color:#fff">www.aluguercarro.co.mz</a></div>
+<div><div style="font-size:11px;letter-spacing:.24em;color:#7F92B8;font-weight:600;margin-bottom:8px">MORADA</div><span style="color:#fff">Avenida Exemplo, Nº 000, Maputo, Moçambique</span></div>
+</div>
+</div>
+<div style="border-top:1px solid rgba(255,255,255,.1);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#7F92B8">
+<span>© 2026 AluguerCarro — Aluguer de Viaturas &amp; Transportes</span>
+<span>Preços sob consulta. Valores dependem do período, destino e tipo de serviço.</span>
+</div>
+</div>
+</footer>
+</div>
+<script>
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){
+ var c=b.dataset.cat;document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
+ document.querySelectorAll('article[data-cat]').forEach(function(a){a.style.display=(c==='all'||a.dataset.cat===c)?'':'none'});});});
+</script>
+</body>
+</html>
