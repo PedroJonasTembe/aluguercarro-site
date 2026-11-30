@@ -148,20 +148,16 @@
   /* ---------- Carrossel (telemóvel/tablet) ---------- */
   var mq = window.matchMedia('(max-width:900px)');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var ARROW_L = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>';
-  var ARROW_R = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+    var ARROW_R = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
   function Carousel(el, label) {
     var ctrl = document.createElement('div');
     ctrl.className = 'car-ctrl';
-    ctrl.innerHTML = '<div class="car-hint">DESLIZE PARA VER MAIS ' + ARROW_R + '</div>' +
-      '<div class="car-row"><button type="button" class="car-btn" data-d="-1" aria-label="Anterior">' + ARROW_L + '</button>' +
-      '<div class="car-bar" aria-hidden="true"><i></i></div><span class="car-count" aria-live="polite"></span>' +
-      '<button type="button" class="car-btn" data-d="1" aria-label="Seguinte">' + ARROW_R + '</button></div>';
+    ctrl.innerHTML = '<div class="car-row"><div class="car-bar" aria-hidden="true"><i></i></div><span class="car-count"></span></div>' +
+      '<div class="car-hint">DESLIZE PARA VER MAIS ' + ARROW_R + '</div>';
     el.parentNode.insertBefore(ctrl, el.nextSibling);
     el.setAttribute('aria-roledescription', 'carrossel');
     el.setAttribute('aria-label', label);
     var hint = ctrl.querySelector('.car-hint'), bar = ctrl.querySelector('.car-bar i'), count = ctrl.querySelector('.car-count');
-    var prev = ctrl.querySelector('[data-d="-1"]'), next = ctrl.querySelector('[data-d="1"]');
     var idx = 0, ticking = false, lastTouch = 0, inView = false, timer = null;
     function items() { return Array.prototype.filter.call(el.children, function (c) { return c.offsetParent !== null && !c.classList.contains('fleet-empty'); }); }
     function update() {
@@ -174,7 +170,6 @@
       list.forEach(function (c, i) { c.classList.toggle('is-active', i === idx); });
       bar.style.width = ((idx + 1) / n * 100) + '%';
       count.textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0');
-      prev.disabled = idx === 0; next.disabled = idx === n - 1;
     }
     function go(i, smooth) {
       var list = items(); if (!list.length) return;
@@ -185,13 +180,12 @@
     function userAct() { lastTouch = Date.now(); hint.classList.add('gone'); }
     el.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
     ['pointerdown', 'touchstart', 'wheel'].forEach(function (ev) { el.addEventListener(ev, userAct, { passive: true }); });
-    ctrl.addEventListener('click', function (e) { var b = e.target.closest('.car-btn'); if (!b) return; userAct(); go(idx + Number(b.dataset.d)); });
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[0].isIntersecting; }, { threshold: .5 }).observe(el);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[0].isIntersecting; }, { threshold: .25 }).observe(el);
     function tick() {
-      if (reduce || !mq.matches || !inView || document.hidden || Date.now() - lastTouch < 9000) return;
+      if (reduce || !mq.matches || !inView || document.hidden || Date.now() - lastTouch < 5000) return;
       go(idx + 1);
     }
-    function start() { clearInterval(timer); timer = setInterval(tick, 4200); }
+    function start() { clearInterval(timer); timer = setInterval(tick, 3500); }
     start();
     el.classList.add('ready');
     mq.addEventListener ? mq.addEventListener('change', update) : mq.addListener(update);
@@ -199,6 +193,15 @@
     setTimeout(update, 50);
     return { refresh: function () { el.scrollLeft = 0; setTimeout(update, 30); } };
   }
+  /* Serviços no computador: faixa contínua (clones só para o efeito visual) */
+  (function () {
+    var g = document.getElementById('services-grid'); if (!g) return;
+    var vp = document.createElement('div'); vp.className = 'svc-vp';
+    g.parentNode.insertBefore(vp, g); vp.appendChild(g);
+    Array.prototype.slice.call(g.children).forEach(function (c) {
+      var k = c.cloneNode(true); k.setAttribute('aria-hidden', 'true'); k.setAttribute('data-clone', ''); g.appendChild(k);
+    });
+  })();
   var carousels = {};
   var svcGrid = document.getElementById('services-grid');
   if (svcGrid) carousels.svc = Carousel(svcGrid, 'Serviços');

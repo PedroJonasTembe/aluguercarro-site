@@ -46,7 +46,7 @@ header.scrolled{box-shadow:0 10px 30px -18px rgba(11,27,58,.35)}
   [data-carousel]>.fleet-empty{flex-basis:100%}
   .card:hover{transform:none}
   .car-ctrl{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:6px}
-  .car-row{display:flex;align-items:center;gap:14px;width:100%;max-width:420px}
+  .car-row{display:flex;align-items:center;gap:14px;width:100%;max-width:300px}
   .car-btn{width:44px;height:44px;border-radius:50%;border:1.5px solid #DCE3F0;background:#fff;color:#0B1B3A;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
   .car-btn:disabled{opacity:.35}
   .car-bar{flex:1;height:4px;border-radius:4px;background:#DCE3F0;overflow:hidden}
@@ -71,3 +71,15 @@ header.scrolled{box-shadow:0 10px 30px -18px rgba(11,27,58,.35)}
   div:has(> #fleet-cats)::-webkit-scrollbar{display:none}
   div:has(> #fleet-cats) .chip,div:has(> #fleet-cats) .only-av{flex-shrink:0;white-space:nowrap}
 }
+
+/* Serviços: clones só aparecem na faixa do computador */
+[data-clone]{display:none!important}
+@media (min-width:901px) and (prefers-reduced-motion:no-preference){
+  .svc-vp{overflow:hidden;margin:0 -24px;padding:10px 24px 24px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  #services-grid{display:flex!important;width:max-content;gap:20px!important;animation:svc-marquee 48s linear infinite}
+  #services-grid>*{width:290px;flex-shrink:0}
+  #services-grid>[data-clone]{display:flex!important}
+  .svc-vp:hover #services-grid,#services-grid:focus-within{animation-play-state:paused}
+  #services-grid .card:hover{transform:translateY(-6px)}
+}
+@keyframes svc-marquee{to{transform:translateX(calc(-50% - 10px))}}
